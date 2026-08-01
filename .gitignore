@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.replit
+.replit-artifact/
+tsconfig.tsbuildinfo
+*.log
