@@ -844,7 +844,7 @@ export const papers: Record<number, Paper> = {
           "C",
           "D"
         ],
-        "correctAnswer": "B"
+        "correctAnswer": "C"
       },
       {
         "id": "2024-q46",
@@ -992,8 +992,7 @@ export const papers: Record<number, Paper> = {
         ],
         "correctAnswer": [
           "A",
-          "B",
-          "C"
+          "B"
         ]
       },
       {
