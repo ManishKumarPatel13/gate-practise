@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { VirtualCalculator } from '@/components/VirtualCalculator';
+import { QuestionImageViewer } from '@/components/QuestionImageViewer';
 import { 
   Calculator, 
   Menu, 
@@ -320,14 +321,13 @@ export default function Exam() {
                     {currentQuestion.text}
                   </Badge>
                 </div>
-                <div className="rounded-lg md:rounded-xl border border-border bg-card p-1 md:p-2 shadow-sm">
-                  <img
-                    src={currentQuestion.imageUrl}
-                    alt={`GATE ${paper.year} question ${currentQuestion.questionNumber}, source page ${currentQuestion.sourcePage}`}
-                    className="mx-auto h-auto max-h-[65vh] md:max-h-[58vh] w-full object-contain object-top"
-                    data-testid={`img-question-page-${currentQuestion.questionNumber}`}
-                  />
-                </div>
+                <QuestionImageViewer
+                  imageUrl={currentQuestion.imageUrl}
+                  altText={`GATE ${paper.year} question ${currentQuestion.questionNumber}, source page ${currentQuestion.sourcePage}`}
+                  questionNumber={currentQuestion.questionNumber}
+                  sourcePage={currentQuestion.sourcePage}
+                  year={paper.year}
+                />
               </div>
 
               <Separator className="my-6" />
