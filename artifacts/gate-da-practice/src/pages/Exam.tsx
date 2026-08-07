@@ -275,7 +275,7 @@ export default function Exam() {
             <div className="flex items-center justify-between">
               <div className="flex gap-1 md:gap-2">
                 <Badge variant="outline" className="bg-primary/5 font-semibold text-primary rounded-sm uppercase tracking-widest text-[10px] md:text-xs px-1.5 md:px-2.5">
-                  {currentQuestion.section === 'GA' ? 'General Aptitude' : 'Data Science & AI'}
+                  {currentQuestion.section === 'GA' ? 'General Aptitude' : (paper.year === 2028 ? 'Machine Learning' : 'Data Science & AI')}
                 </Badge>
                 <Badge variant="outline" className="rounded-sm text-[10px] md:text-xs px-1.5 md:px-2.5">
                   {currentQuestion.type}
@@ -518,72 +518,76 @@ export default function Exam() {
 
           {/* Question Buttons Grid */}
           <ScrollArea className="flex-1 p-2">
-            <div className="mb-4">
-              <div className="text-sm font-semibold mb-2 px-1 text-muted-foreground flex justify-between">
-                <span>General Aptitude</span>
+            {paper.questions.some(q => q.section === 'GA') && (
+              <div className="mb-4">
+                <div className="text-sm font-semibold mb-2 px-1 text-muted-foreground flex justify-between">
+                  <span>General Aptitude</span>
+                </div>
+                <div className="grid grid-cols-5 gap-1.5 p-1">
+                  {paper.questions.filter(q => q.section === 'GA').map((q, idx) => {
+                    const stat = statuses[q.id] || 'not_visited';
+                    let className = 'w-10 h-9 text-sm font-medium border border-border flex items-center justify-center cursor-pointer transition-transform hover:scale-105';
+                    
+                    if (stat === 'answered') className += ' status-badge-answered';
+                    else if (stat === 'not_answered') className += ' status-badge-not-answered';
+                    else if (stat === 'marked_for_review') className += ' status-badge-review';
+                    else if (stat === 'answered_and_marked_for_review') className += ' status-badge-answered-review';
+                    else className += ' status-badge-not-visited';
+
+                    if (currentQuestion.id === q.id) {
+                      className += ' ring-2 ring-primary ring-offset-1 ring-offset-background z-10';
+                    }
+
+                    return (
+                      <div 
+                        key={q.id} 
+                        className={className}
+                        onClick={() => goToQuestion(idx)}
+                        data-testid={`palette-btn-${q.id}`}
+                      >
+                        {q.questionNumber}
+                      </div>
+                    );
+                  })}
+                </div>
               </div>
-              <div className="grid grid-cols-5 gap-1.5 p-1">
-                {paper.questions.filter(q => q.section === 'GA').map((q, idx) => {
-                  const stat = statuses[q.id] || 'not_visited';
-                  let className = 'w-10 h-9 text-sm font-medium border border-border flex items-center justify-center cursor-pointer transition-transform hover:scale-105';
-                  
-                  if (stat === 'answered') className += ' status-badge-answered';
-                  else if (stat === 'not_answered') className += ' status-badge-not-answered';
-                  else if (stat === 'marked_for_review') className += ' status-badge-review';
-                  else if (stat === 'answered_and_marked_for_review') className += ' status-badge-answered-review';
-                  else className += ' status-badge-not-visited';
+            )}
 
-                  if (currentQuestion.id === q.id) {
-                    className += ' ring-2 ring-primary ring-offset-1 ring-offset-background z-10';
-                  }
+            {paper.questions.some(q => q.section === 'DA') && (
+              <div>
+                <div className="text-sm font-semibold mb-2 px-1 text-muted-foreground flex justify-between">
+                  <span>{paper.year === 2028 ? 'Machine Learning' : 'Data Science & AI'}</span>
+                </div>
+                <div className="grid grid-cols-5 gap-1.5 p-1">
+                  {paper.questions.filter(q => q.section === 'DA').map((q) => {
+                    const idx = paper.questions.findIndex(x => x.id === q.id);
+                    const stat = statuses[q.id] || 'not_visited';
+                    let className = 'w-10 h-9 text-sm font-medium border border-border flex items-center justify-center cursor-pointer transition-transform hover:scale-105';
+                    
+                    if (stat === 'answered') className += ' status-badge-answered';
+                    else if (stat === 'not_answered') className += ' status-badge-not-answered';
+                    else if (stat === 'marked_for_review') className += ' status-badge-review';
+                    else if (stat === 'answered_and_marked_for_review') className += ' status-badge-answered-review';
+                    else className += ' status-badge-not-visited';
 
-                  return (
-                    <div 
-                      key={q.id} 
-                      className={className}
-                      onClick={() => goToQuestion(idx)}
-                      data-testid={`palette-btn-${q.id}`}
-                    >
-                      {q.questionNumber}
-                    </div>
-                  );
-                })}
+                    if (currentQuestion.id === q.id) {
+                      className += ' ring-2 ring-primary ring-offset-1 ring-offset-background z-10';
+                    }
+
+                    return (
+                      <div 
+                        key={q.id} 
+                        className={className}
+                        onClick={() => goToQuestion(idx)}
+                        data-testid={`palette-btn-${q.id}`}
+                      >
+                        {q.questionNumber}
+                      </div>
+                    );
+                  })}
+                </div>
               </div>
-            </div>
-
-            <div>
-              <div className="text-sm font-semibold mb-2 px-1 text-muted-foreground flex justify-between">
-                <span>Data Science & AI</span>
-              </div>
-              <div className="grid grid-cols-5 gap-1.5 p-1">
-                {paper.questions.filter(q => q.section === 'DA').map((q) => {
-                  const idx = paper.questions.findIndex(x => x.id === q.id);
-                  const stat = statuses[q.id] || 'not_visited';
-                  let className = 'w-10 h-9 text-sm font-medium border border-border flex items-center justify-center cursor-pointer transition-transform hover:scale-105';
-                  
-                  if (stat === 'answered') className += ' status-badge-answered';
-                  else if (stat === 'not_answered') className += ' status-badge-not-answered';
-                  else if (stat === 'marked_for_review') className += ' status-badge-review';
-                  else if (stat === 'answered_and_marked_for_review') className += ' status-badge-answered-review';
-                  else className += ' status-badge-not-visited';
-
-                  if (currentQuestion.id === q.id) {
-                    className += ' ring-2 ring-primary ring-offset-1 ring-offset-background z-10';
-                  }
-
-                  return (
-                    <div 
-                      key={q.id} 
-                      className={className}
-                      onClick={() => goToQuestion(idx)}
-                      data-testid={`palette-btn-${q.id}`}
-                    >
-                      {q.questionNumber}
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
+            )}
           </ScrollArea>
 
           {/* Submit Button */}

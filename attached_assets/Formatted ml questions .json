@@ -1,0 +1,521 @@
+[
+  {
+    "id": "q1",
+    "type": "MSQ",
+    "question": "Which of the following options is/are correct about train, test and true error for a model without any regularization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Test error is $\\ge$ Train error"
+      },
+      {
+        "id": "B",
+        "text": "True error $\\ge$ Test error"
+      },
+      {
+        "id": "C",
+        "text": "Test error $\\ge$ True error"
+      },
+      {
+        "id": "D",
+        "text": "True error $\\ge$ Train error"
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "type": "MSQ",
+    "question": "Let a logistic regression model is learned on a dataset with threshold probability for being labeled as positive class is 0.5. Then, which of the following options is/are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If the threshold value increases, the True Positive Rate (TPR) increases."
+      },
+      {
+        "id": "B",
+        "text": "If the threshold value increases, the True Positive Rate (TPR) decreases."
+      },
+      {
+        "id": "C",
+        "text": "If the threshold value increases, the False Positive Rate (FPR) increases."
+      },
+      {
+        "id": "D",
+        "text": "If the threshold value increases, the False Positive Rate (FPR) decreases."
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "type": "MCQ",
+    "question": "Consider a ROC curve, plotted for a classifier for different values of threshold, as shown with points A, B, C, D, E, F along the curve.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Point A has lower sensitivity than Point B."
+      },
+      {
+        "id": "B",
+        "text": "Point B and C have same specificity."
+      },
+      {
+        "id": "C",
+        "text": "Point D and E have same specificity."
+      },
+      {
+        "id": "D",
+        "text": "Point E and F have same sensitivity."
+      }
+    ]
+  },
+  {
+    "id": "q4",
+    "type": "MCQ",
+    "question": "Consider a linear regression dataset as \\{(x_1, y_1), (x_2, y_2), ..., (x_n, y_n)\\}: where $y_i = f(x_i) + \\varepsilon \\quad \\forall i$ and $\\varepsilon \\sim N(0, 1)$. If a classifier $\\hat{f}(x)$ is obtained by a machine learning algorithm trained on $m$ ($< n$) datapoints if test error, considering points from $m + 1$ to $n$ is 1.25, then what is true error in finding the function $f(x)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "11.5"
+      },
+      {
+        "id": "B",
+        "text": "12.5"
+      },
+      {
+        "id": "C",
+        "text": "13.5"
+      },
+      {
+        "id": "D",
+        "text": "Insufficient Data"
+      }
+    ]
+  },
+  {
+    "id": "q5",
+    "type": "MSQ",
+    "question": "Which of the following options is/are correct about True Positive Rate (TPR)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If false Negative increases, then TPR increases."
+      },
+      {
+        "id": "B",
+        "text": "If false Negative increases, then TPR decreases."
+      },
+      {
+        "id": "C",
+        "text": "If True positive increases, then TPR increases."
+      },
+      {
+        "id": "D",
+        "text": "If True positive increases, then TPR decreases."
+      }
+    ]
+  },
+  {
+    "id": "q6",
+    "type": "MSQ",
+    "question": "Which of the following options is/are correct about False Positive Rate (FPR)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If false positive increases, then FPR increases."
+      },
+      {
+        "id": "B",
+        "text": "If false positive increases, then FPR decreases."
+      },
+      {
+        "id": "C",
+        "text": "If True Negative increases, then FPR increases."
+      },
+      {
+        "id": "D",
+        "text": "If True Negative increases, then FPR decreases."
+      }
+    ]
+  },
+  {
+    "id": "q7",
+    "type": "NAT",
+    "question": "Consider a dataset of 100 data-points, where 60 datapoints has positive label and 40 datapoints has negative label. Then what is the sum of True Positive Rate (TPR) and false positive rate (FPR) for K-NN classifier with K = 100?",
+    "options": null
+  },
+  {
+    "id": "q8",
+    "type": "MSQ",
+    "question": "Which of the following options is/are always correct by precision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If false positive increases, then precision increases for positive class."
+      },
+      {
+        "id": "B",
+        "text": "If false positive increases, then precision decreases for positive class."
+      },
+      {
+        "id": "C",
+        "text": "If True positive increases, then precision increases for positive class."
+      },
+      {
+        "id": "D",
+        "text": "If True positive increases, then precision decreases for positive class."
+      }
+    ]
+  },
+  {
+    "id": "q9",
+    "type": "MSQ",
+    "question": "Which of the following statement is/are correct for recall?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If false Negative increases, then recall increases for positive class."
+      },
+      {
+        "id": "B",
+        "text": "If false Negative increases, then recall decreases for positive class."
+      },
+      {
+        "id": "C",
+        "text": "If True positive increases, then recall increases for positive class."
+      },
+      {
+        "id": "D",
+        "text": "If True positive increases, then recall decreases for positive class."
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "MCQ",
+    "question": "Which of the following options is/are correct about F1-score?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As True positive increases, F1-score increases."
+      },
+      {
+        "id": "B",
+        "text": "As True positive increases, F1-score decreases."
+      },
+      {
+        "id": "C",
+        "text": "As True Negative increases, F1-score increases."
+      },
+      {
+        "id": "D",
+        "text": "As True Negative increases, F1-score decreases."
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "NAT",
+    "question": "Consider the true label vector for a dataset $y$ as $[1, 0, 1, 1, 0, 1]$ and predicted label vector $\\hat{y}$ as $[1, 1, 1, 0, 0, 1]$ by some classifier, what is recall + precision of positive (1) class?",
+    "options": null
+  },
+  {
+    "id": "q12",
+    "type": "MSQ",
+    "question": "Consider a 2D graph of a dataset where 'x' belongs to positive class and 'o' belongs to negative class along with decision learned by a classifier. Then, which of the following statements is/are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "for positive class, recall $\\ge$ precision"
+      },
+      {
+        "id": "B",
+        "text": "for positive class, precision $\\ge$ recall"
+      },
+      {
+        "id": "C",
+        "text": "for negative class, recall $\\ge$ precision"
+      },
+      {
+        "id": "D",
+        "text": "for negative class, precision $\\ge$ recall"
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "NAT",
+    "question": "Consider a dataset as \\{(-2, +1), (-1, -1), (0, +1), (1, +1), (2, -1), (3, +1)\\}. If a K-NN algorithm with K = n (No. of training points) is learned on the above dataset, then what is LOOCV error?",
+    "options": null
+  },
+  {
+    "id": "q14",
+    "type": "MSQ",
+    "question": "Consider a dataset with $2n$ points where $n$ points belong to positive class and other $n$ points belong to negative class. If K-NN algorithm with K = No. of training points is learned on the above dataset, then which of the following is/are correct about LOOCV error and LOOCV accuracy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The LOOCV accuracy will always be 0%."
+      },
+      {
+        "id": "B",
+        "text": "The LOOCV accuracy will always be 100%."
+      },
+      {
+        "id": "C",
+        "text": "The LOOCV error will always be 100%."
+      },
+      {
+        "id": "D",
+        "text": "The LOOCV error will always be 0%."
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "MCQ",
+    "question": "Consider a dataset of a population out which 2% are suffering from a hazardous disease. A clinic have developed a test to find whether a patient is suffering from the disease or not. The clinic calculates accuracy, precision and recall of the test, then on which among these three, the clinic will more rely to conclude whether this test can be adopted to find the disease in patient or not?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Accuracy"
+      },
+      {
+        "id": "B",
+        "text": "Precision"
+      },
+      {
+        "id": "C",
+        "text": "Recall"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "NAT",
+    "question": "Consider a dataset as \\{([1, 1]^T, +1), ([1, 2]^T, -1), ([2, 2]^T, +1), ([2, 1]^T, -1)\\}. If 1-NN algorithm is learned with Leave-one-out-cross-validation (LOOCV) method, then what is LOOCV error for the above dataset?",
+    "options": null
+  },
+  {
+    "id": "q17",
+    "type": "MCQ",
+    "question": "Suppose a hard-margin SVM model is learned on dataset with $n$ ($> 3$) points and if the LOOCV error is found to be zero, then number of support vectors for the model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "n - 1"
+      },
+      {
+        "id": "C",
+        "text": "n"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "NAT",
+    "question": "If in a hard-margin SVM model, there are 5 support vectors learned on a dataset with 20 data points, then what is the maximum LOOCV error?",
+    "options": null
+  },
+  {
+    "id": "q19",
+    "type": "MSQ",
+    "question": "Which of the following options is/are correct about the relationship between the Lagrange multiplier $\\mu$ associated with slack variable $\\xi$ and classification of the point in soft-margin SVM model? [C is regularisation parameter]",
+    "options": [
+      {
+        "id": "A",
+        "text": "If $\\mu = C$ the model correctly classify a point with being one of the support vectors."
+      },
+      {
+        "id": "B",
+        "text": "If $0 < \\mu < C$ the point is correctly classified with being one of the support vectors."
+      },
+      {
+        "id": "C",
+        "text": "If $\\mu = C$ the model correctly classify the point with not being one of the support vectors."
+      },
+      {
+        "id": "D",
+        "text": "If $\\mu = 0$ the model misclassify the point with not being one of the support vectors."
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "NAT",
+    "question": "Consider a dataset as \\{([1, 0]^T, +1), ([10, 5]^T, +1), ([10, -5]^T, +1), ([12, 0]^T, +1), ([-10, 0]^T, -1), ([-10, 5]^T, -1), ([-10, -5]^T, -1)\\}. If we use leave one out cross validation on above dataset to optimize hard SVM model, then what is the average misclassified points for this cross validation method?",
+    "options": null
+  },
+  {
+    "id": "q21",
+    "type": "MSQ",
+    "question": "Which of the following option is/are correct about Leave-One-Out cross-validation (LOOCV) method and K-NN algorithm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "for 1-NN algorithm, the LOOCV error is always 0."
+      },
+      {
+        "id": "B",
+        "text": "for 1-NN algorithm, the LOOCV error can be non-zero."
+      },
+      {
+        "id": "C",
+        "text": "for K-NN algorithm with K > 1, the LOOCV error is always 0."
+      },
+      {
+        "id": "D",
+        "text": "for K-NN algorithm with K > 1, the LOOCV error can be non-zero."
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "MCQ",
+    "question": "Consider the objective function of Soft-Margin SVM algorithm as $\\min_{w,b} \\frac{1}{2} ||w||^2 + C \\sum_{i=1}^n \\xi_i$ s.t. $(w^T x_i + b)y_i + \\xi_i \\ge 1 \\quad \\forall i, \\xi_i \\ge 0$ where C is regularisation parameter. Then which of the following options is/are correct about the test error and the parameter C?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As C increases, test error increases."
+      },
+      {
+        "id": "B",
+        "text": "As C decreases, test error increases."
+      },
+      {
+        "id": "C",
+        "text": "As C increases, test error decreases."
+      },
+      {
+        "id": "D",
+        "text": "As C decreases, test error decreases."
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "MCQ",
+    "question": "Consider a dataset as \\{([0, 0]^T, +1)_{P_1}, ([2, 0]^T, +1)_{P_2}, ([0, 1]^T, +1)_{P_3}, ([-2, 0]^T, -1)_{P_4}, ([0.5, 0]^T, -1)_{P_5}, ([1, 0]^T, +1)_{P_6}\\}. If a soft-margin SVM model with regularisation parameter C = 6 is learned with Lagrange multiplier associated with slack variables of points $P_1, P_3, P_5$ are 0 and for points $P_2, P_4, P_6$ are 6, 6 and 2, then what is the optimal weight vector $w$ learned by the model? [Ignore the bias term]",
+    "options": [
+      {
+        "id": "A",
+        "text": "[6, 1]"
+      },
+      {
+        "id": "B",
+        "text": "[1, 1]"
+      },
+      {
+        "id": "C",
+        "text": "[6, 6]"
+      },
+      {
+        "id": "D",
+        "text": "[1, 6]"
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "MSQ",
+    "question": "Which of the following option is/are correct about the relation between Lagrange multiplier $\\alpha$ associated with data-point constraint and Lagrange multiplier $\\mu$ associated with the slack variable associated with data-point? [C is regularisation parameter]",
+    "options": [
+      {
+        "id": "A",
+        "text": "If $\\alpha = 0$ then $\\mu = C$"
+      },
+      {
+        "id": "B",
+        "text": "If $\\alpha = 0$ then $\\mu = 0$"
+      },
+      {
+        "id": "C",
+        "text": "If $0 < \\alpha < C$ then $0 < \\mu < C$"
+      },
+      {
+        "id": "D",
+        "text": "If $\\alpha = C$ then $\\mu = 0$"
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "MCQ",
+    "question": "If the value of $(w^T x + b) y$ is -2 for a point $(x, y)$, then what is the value for slack variable for this point, where $w$ and $b$ are parameters learned by soft-margin SVM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "-2"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "3"
+      }
+    ]
+  },
+  {
+    "id": "q26",
+    "type": "MSQ",
+    "question": "Which of the following options is/are correct about the slack variable $\\xi$ for a data-point $(x, y)$ in soft-margin SVM model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If $0 < \\xi < 1$, the model will correctly predict the class of the data-point."
+      },
+      {
+        "id": "B",
+        "text": "If $\\xi = 0$, the model will incorrectly predict the class of the data-point."
+      },
+      {
+        "id": "C",
+        "text": "If $\\xi > 0$, the model will correctly predict the class of the data-point."
+      },
+      {
+        "id": "D",
+        "text": "If $\\xi > 1$, the model will incorrectly predict the class of the data-point."
+      }
+    ]
+  },
+  {
+    "id": "q27",
+    "type": "MSQ",
+    "question": "Which of the following options is/are correct about the slack variable $\\xi$ for a data-point $(x, y)$ in soft-margin SVM model, where $w$ and $b$ are the parameters learned by the model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If $\\xi > 0$, then $(w^T x + b)y < 0$"
+      },
+      {
+        "id": "B",
+        "text": "If $\\xi = 0$, then $(w^T x + b)y = 1$"
+      },
+      {
+        "id": "C",
+        "text": "If $\\xi > 1$, then $(w^T x + b)y < 0$"
+      },
+      {
+        "id": "D",
+        "text": "If $\\xi > 2$, then $(w^T x + b)y < -1$"
+      }
+    ]
+  }
+]

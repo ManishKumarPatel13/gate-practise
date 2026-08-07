@@ -1,0 +1,220 @@
+[
+  {
+    "id": "q1",
+    "type": "MSQ",
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explanation": "Without regularization, model training focuses purely on empirical risk minimization, leading to potential overfitting. Therefore, test error >= train error and true error >= train error."
+  },
+  {
+    "id": "q2",
+    "type": "MSQ",
+    "answer": [
+      "B",
+      "D"
+    ],
+    "explanation": "Increasing the decision threshold makes the model more conservative in predicting the positive class. This decreases both the True Positive Rate (TPR) and the False Positive Rate (FPR)."
+  },
+  {
+    "id": "q3",
+    "type": "MCQ",
+    "answer": [
+      "A"
+    ],
+    "explanation": "Sensitivity corresponds to TPR on the Y-axis of an ROC curve. Point A lies closer to the origin along the curve than Point B, giving it lower sensitivity."
+  },
+  {
+    "id": "q4",
+    "type": "MCQ",
+    "answer": [
+      "D"
+    ],
+    "explanation": "Test Error = True Error + Irreducible Error Variance (σ²). Given Test Error = 1.25 and noise variance σ² = 1, True Error = 1.25 - 1 = 0.25. Since 0.25 is not listed among options A, B, or C, the correct option is 'Insufficient Data'."
+  },
+  {
+    "id": "q5",
+    "type": "MSQ",
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "TPR = TP / (TP + FN). An increase in FN increases the denominator, decreasing TPR. An increase in TP increases TPR."
+  },
+  {
+    "id": "q6",
+    "type": "MSQ",
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explanation": "FPR = FP / (FP + TN). An increase in FP increases FPR. An increase in TN increases the denominator, decreasing FPR."
+  },
+  {
+    "id": "q7",
+    "type": "NAT",
+    "answer": 2,
+    "explanation": "For K = 100, the neighbor set for every point includes the entire dataset (60 positive, 40 negative). Since positive is the majority, all points are predicted positive. Thus TP = 60, FN = 0 (TPR = 1.0) and FP = 40, TN = 0 (FPR = 1.0). TPR + FPR = 1.0 + 1.0 = 2."
+  },
+  {
+    "id": "q8",
+    "type": "MSQ",
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "Precision = TP / (TP + FP). An increase in FP decreases precision, whereas an increase in TP increases precision."
+  },
+  {
+    "id": "q9",
+    "type": "MSQ",
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "Recall = TP / (TP + FN). An increase in FN decreases recall, whereas an increase in TP increases recall."
+  },
+  {
+    "id": "q10",
+    "type": "MCQ",
+    "answer": [
+      "A"
+    ],
+    "explanation": "F1-score = 2*TP / (2*TP + FP + FN). Increasing TP monotonically increases the F1-score. True Negatives (TN) do not enter the F1 calculation."
+  },
+  {
+    "id": "q11",
+    "type": "NAT",
+    "answer": 1.5,
+    "explanation": "TP = 3, FP = 1, FN = 1. Recall = 3/(3+1) = 0.75, Precision = 3/(3+1) = 0.75. Recall + Precision = 0.75 + 0.75 = 1.5."
+  },
+  {
+    "id": "q12",
+    "type": "MSQ",
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explanation": "For the positive class, all positive samples are captured (Recall = 1.0) while some negative samples are included (Precision < 1.0), so Recall >= Precision. For the negative class, Precision = 1.0 while Recall < 1.0, so Precision >= Recall."
+  },
+  {
+    "id": "q13",
+    "type": "NAT",
+    "answer": 0.3333,
+    "explanation": "With K = 5 training points in each LOOCV fold, the majority class of the remaining 5 points is predicted. Leaving out a positive leaves 3 positive/2 negative (predicted +1, 0 error). Leaving out a negative leaves 4 positive/1 negative (predicted +1, 1 error each). Total errors = 2 out of 6, so LOOCV error = 2/6 ≈ 0.3333."
+  },
+  {
+    "id": "q14",
+    "type": "MSQ",
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "In each LOOCV fold of K = 2n-1, leaving out one instance leaves a strict majority of the opposite class (n vs n-1). Every point is misclassified, yielding 0% LOOCV accuracy and 100% LOOCV error."
+  },
+  {
+    "id": "q15",
+    "type": "MCQ",
+    "answer": [
+      "C"
+    ],
+    "explanation": "In rare hazardous disease screening (2% prevalence), false negatives are critical/life-threatening. High Recall ensures almost all true positive cases are identified."
+  },
+  {
+    "id": "q16",
+    "type": "NAT",
+    "answer": 1,
+    "explanation": "In a 2D unit square with alternating labels, the 2 nearest neighbors to any corner point are adjacent corners with distance 1, both having the opposite label. Thus 1-NN misclassifies all 4 points in LOOCV, giving an error of 1.0 (100%)."
+  },
+  {
+    "id": "q17",
+    "type": "MCQ",
+    "answer": [
+      "D"
+    ],
+    "explanation": "An LOOCV error of zero bound (E[error] <= E[SV]/n) guarantees that non-support vectors are correctly classified, but it does not uniquely fix the exact number of support vectors."
+  },
+  {
+    "id": "q18",
+    "type": "NAT",
+    "answer": 0.25,
+    "explanation": "In hard-margin SVM LOOCV, only support vectors can potentially be misclassified when removed. Maximum LOOCV error = Number of SVs / Total points = 5 / 20 = 0.25."
+  },
+  {
+    "id": "q19",
+    "type": "MSQ",
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "Using KKT conditions μ_i + α_i = C and μ_i * ξ_i = 0: if 0 < μ < C, then α > 0 and ξ = 0 (support vector on margin, correctly classified). If μ = C, then α = 0 and ξ = 0 (non-support vector, correctly classified)."
+  },
+  {
+    "id": "q20",
+    "type": "NAT",
+    "answer": 0,
+    "explanation": "Leaving out any point in LOOCV still leaves support vectors defining the separating boundary, resulting in 0 misclassifications across all folds. The average misclassified points is 0."
+  },
+  {
+    "id": "q21",
+    "type": "MSQ",
+    "answer": [
+      "B",
+      "D"
+    ],
+    "explanation": "LOOCV error can be non-zero for 1-NN as well as for K-NN with K > 1 depending on spatial class distribution."
+  },
+  {
+    "id": "q22",
+    "type": "MCQ",
+    "answer": [
+      "B"
+    ],
+    "explanation": "Decreasing C reduces the penalty on training errors, widening the margin but potentially leading to underfitting, which increases test error."
+  },
+  {
+    "id": "q23",
+    "type": "MCQ",
+    "answer": [
+      "D"
+    ],
+    "explanation": "Using α_i = C - μ_i: α_1=6, α_2=0, α_3=6, α_4=0, α_5=6, α_6=4. Weight vector w = Σ α_i y_i x_i = 6(+1)[0,0]^T + 6(+1)[0,1]^T + 6(-1)[0.5,0]^T + 4(+1)[1,0]^T = [-3+4, 6]^T = [1, 6]^T."
+  },
+  {
+    "id": "q24",
+    "type": "MSQ",
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "The dual stationarity constraint for soft-margin SVM gives α + μ = C. Thus, if α=0 then μ=C; if 0<α<C then 0<μ<C; if α=C then μ=0."
+  },
+  {
+    "id": "q25",
+    "type": "MCQ",
+    "answer": [
+      "D"
+    ],
+    "explanation": "The constraint is y_i(w^T x_i + b) >= 1 - ξ_i. Given y(w^T x + b) = -2, ξ = 1 - (-2) = 3."
+  },
+  {
+    "id": "q26",
+    "type": "MSQ",
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explanation": "If 0 < ξ < 1, y_i(w^T x_i + b) > 0, so the point lies on the correct side of the hyperplane (correctly predicted). If ξ > 1, y_i(w^T x_i + b) < 0, so the point lies on the wrong side (incorrectly predicted)."
+  },
+  {
+    "id": "q27",
+    "type": "MSQ",
+    "answer": [
+      "C",
+      "D"
+    ],
+    "explanation": "Since y(w^T x + b) = 1 - ξ: if ξ > 1, y(w^T x + b) < 0. If ξ > 2, y(w^T x + b) < -1."
+  }
+]

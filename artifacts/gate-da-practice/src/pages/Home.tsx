@@ -39,6 +39,15 @@ export default function Home() {
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {Object.values(papers).map((paper) => {
             const isMock = paper.year >= 2027;
+            const totalMarks = paper.questions.reduce((sum, q) => sum + q.marks, 0);
+            const gaQuestions = paper.questions.filter(q => q.section === 'GA');
+            const daQuestions = paper.questions.filter(q => q.section === 'DA');
+            const gaMarks = gaQuestions.reduce((sum, q) => sum + q.marks, 0);
+            const daMarks = daQuestions.reduce((sum, q) => sum + q.marks, 0);
+
+            let badgeText = 'Mock Test';
+            if (paper.year === 2028) badgeText = 'Topic Test';
+
             return (
               <Card 
                 key={paper.year} 
@@ -54,12 +63,12 @@ export default function Home() {
                     </CardTitle>
                     {isMock && (
                       <Badge className="bg-emerald-500 hover:bg-emerald-600 text-white border-none font-semibold text-[10px] tracking-wider uppercase px-2 py-0.5">
-                        Mock Test
+                        {badgeText}
                       </Badge>
                     )}
                   </div>
                   <CardDescription className="text-sm font-medium text-muted-foreground">
-                    {isMock ? "Full-length 65-Question Practice Exam" : paper.title}
+                    {paper.description || (isMock ? "Full-length Practice Exam" : paper.title)}
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="flex-1 space-y-4 pt-0">
@@ -69,18 +78,22 @@ export default function Home() {
                   </div>
                   <div className="flex items-center gap-2 text-sm text-muted-foreground">
                     <BookOpen className="w-4 h-4 text-emerald-500/80" />
-                    <span>{paper.questions.length} Questions (100 Marks)</span>
+                    <span>{paper.questions.length} Questions ({totalMarks} Marks)</span>
                   </div>
                   
                   <div className="space-y-2 mt-4 pt-4 border-t border-border">
-                    <div className="flex items-center gap-2 text-xs">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
-                      <span>General Aptitude (15 Marks)</span>
-                    </div>
-                    <div className="flex items-center gap-2 text-xs">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
-                      <span>Core DA Subject (85 Marks)</span>
-                    </div>
+                    {gaQuestions.length > 0 && (
+                      <div className="flex items-center gap-2 text-xs">
+                        <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
+                        <span>General Aptitude ({gaMarks} Marks)</span>
+                      </div>
+                    )}
+                    {daQuestions.length > 0 && (
+                      <div className="flex items-center gap-2 text-xs">
+                        <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
+                        <span>{paper.year === 2028 ? 'Machine Learning' : 'Core DA Subject'} ({daMarks} Marks)</span>
+                      </div>
+                    )}
                   </div>
                 </CardContent>
                 <CardFooter className="pt-2 pb-6">
