@@ -6,6 +6,8 @@ import { Badge } from '@/components/ui/badge';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { VirtualCalculator } from '@/components/VirtualCalculator';
 import { QuestionImageViewer } from '@/components/QuestionImageViewer';
+import { FormattedOption } from '@/components/FormattedOption';
+import { FormattedText } from '@/components/FormattedText';
 import { 
   Calculator, 
   Menu, 
@@ -155,6 +157,7 @@ export default function Exam() {
     return true;
   });
   const [localNatAnswer, setLocalNatAnswer] = useState('');
+  const [showOriginalPdfCrop, setShowOriginalPdfCrop] = useState(false);
 
   // Initial setup if not already started
   useEffect(() => {
@@ -244,7 +247,7 @@ export default function Exam() {
       <header className="flex-none h-11 md:h-14 bg-primary text-primary-foreground flex items-center justify-between px-3 md:px-4 shadow-sm z-20">
         <div className="flex items-center gap-4">
           <h1 className="font-bold hidden md:block tracking-tight">{paper.title}</h1>
-          <h1 className="font-bold md:hidden tracking-tight">GATE {paper.year}</h1>
+          <h1 className="font-bold md:hidden tracking-tight">{paper.year >= 2027 ? paper.title : `GATE ${paper.year}`}</h1>
         </div>
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-2 bg-primary-foreground/10 px-3 py-1.5 rounded-md font-mono text-lg font-medium tracking-wider">
@@ -312,22 +315,46 @@ export default function Exam() {
               <div className="mb-4 md:mb-6 space-y-2 md:space-y-3">
                 <div className="hidden md:flex items-center justify-between gap-3">
                   <div>
-                    <p className="text-sm font-semibold text-foreground">Official paper view</p>
+                    <p className="text-sm font-semibold text-foreground">
+                      {paper.year >= 2027 ? "Mock Test Paper View" : "Official paper view"}
+                    </p>
                     <p className="text-xs text-muted-foreground">
-                      GATE {paper.year} · source page {currentQuestion.sourcePage}
+                      {paper.year >= 2027 ? paper.title : `GATE ${paper.year}`} · Page {currentQuestion.sourcePage}
                     </p>
                   </div>
-                  <Badge variant="secondary" className="font-mono text-xs">
-                    {currentQuestion.text}
+                  <Badge variant="secondary" className="font-mono text-xs font-semibold px-2.5 py-1">
+                    Question {currentQuestion.questionNumber} of {paper.questions.length}
                   </Badge>
                 </div>
-                <QuestionImageViewer
-                  imageUrl={currentQuestion.imageUrl}
-                  altText={`GATE ${paper.year} question ${currentQuestion.questionNumber}, source page ${currentQuestion.sourcePage}`}
-                  questionNumber={currentQuestion.questionNumber}
-                  sourcePage={currentQuestion.sourcePage}
-                  year={paper.year}
-                />
+
+                {currentQuestion.text && !currentQuestion.text.startsWith('Question ') && (
+                  <div className="p-4 md:p-6 rounded-xl border border-border bg-card shadow-xs space-y-3 mb-4">
+                    <div className="flex items-center justify-between">
+                      <div className="text-xs font-bold uppercase tracking-wider text-primary">
+                        Question {currentQuestion.questionNumber} Statement
+                      </div>
+                      <Button
+                        variant="ghost"
+                        size="sm"
+                        className="text-xs text-muted-foreground hover:text-foreground h-7 px-2"
+                        onClick={() => setShowOriginalPdfCrop(!showOriginalPdfCrop)}
+                      >
+                        {showOriginalPdfCrop ? "Hide PDF Crop" : "View Original PDF Crop"}
+                      </Button>
+                    </div>
+                    <FormattedText text={currentQuestion.text} className="text-base md:text-lg font-medium" />
+                  </div>
+                )}
+
+                {(!currentQuestion.text || currentQuestion.text.startsWith('Question ') || showOriginalPdfCrop || paper.year < 2027) && (
+                  <QuestionImageViewer
+                    imageUrl={currentQuestion.imageUrl}
+                    altText={`${paper.year >= 2027 ? paper.title : `GATE ${paper.year}`} question ${currentQuestion.questionNumber}, page ${currentQuestion.sourcePage}`}
+                    questionNumber={currentQuestion.questionNumber}
+                    sourcePage={currentQuestion.sourcePage}
+                    year={paper.year}
+                  />
+                )}
               </div>
 
               <Separator className="my-6" />
@@ -351,7 +378,7 @@ export default function Exam() {
                       </div>
                       <div className="flex-1">
                         <span className="font-semibold mr-2">{label}.</span>
-                        <span className="text-foreground/90">{opt}</span>
+                        <FormattedOption text={opt} />
                       </div>
                     </div>
                   );
@@ -373,7 +400,7 @@ export default function Exam() {
                       </div>
                       <div className="flex-1">
                         <span className="font-semibold mr-2">{label}.</span>
-                        <span className="text-foreground/90">{opt}</span>
+                        <FormattedOption text={opt} />
                       </div>
                     </div>
                   );

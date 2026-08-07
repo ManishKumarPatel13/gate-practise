@@ -1,6 +1,7 @@
 import { useLocation } from 'wouter';
 import { papers } from '@/data/gateQuestions';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { useExam } from '@/context/ExamContext';
 import { Clock, BookOpen, GraduationCap, CheckCircle2 } from 'lucide-react';
@@ -36,48 +37,65 @@ export default function Home() {
         </div>
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {Object.values(papers).map((paper) => (
-            <Card key={paper.year} className="group hover-elevate transition-all border-border overflow-hidden flex flex-col">
-              <div className="h-2 w-full bg-primary" />
-              <CardHeader>
-                <CardTitle className="text-2xl flex items-center gap-2" data-testid={`text-paper-title-${paper.year}`}>
-                  GATE {paper.year}
-                </CardTitle>
-                <CardDescription className="text-base">{paper.title}</CardDescription>
-              </CardHeader>
-              <CardContent className="flex-1 space-y-4">
-                <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                  <Clock className="w-4 h-4" />
-                  <span>{paper.durationMinutes} minutes</span>
-                </div>
-                <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                  <BookOpen className="w-4 h-4" />
-                  <span>{paper.questions.length} Questions (100 Marks)</span>
-                </div>
-                
-                <div className="space-y-2 mt-4 pt-4 border-t border-border">
-                  <div className="flex items-center gap-2 text-xs">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
-                    <span>General Aptitude (15 Marks)</span>
+          {Object.values(papers).map((paper) => {
+            const isMock = paper.year >= 2027;
+            return (
+              <Card 
+                key={paper.year} 
+                className={`group hover-elevate transition-all border-border overflow-hidden flex flex-col relative ${
+                  isMock ? 'border-emerald-500/30 shadow-md ring-1 ring-emerald-500/20' : ''
+                }`}
+              >
+                <div className={`h-2 w-full ${isMock ? 'bg-gradient-to-r from-emerald-500 to-teal-600' : 'bg-primary'}`} />
+                <CardHeader className="pb-3">
+                  <div className="flex items-center justify-between gap-2 mb-1">
+                    <CardTitle className="text-2xl font-bold tracking-tight" data-testid={`text-paper-title-${paper.year}`}>
+                      {isMock ? paper.title : `GATE ${paper.year}`}
+                    </CardTitle>
+                    {isMock && (
+                      <Badge className="bg-emerald-500 hover:bg-emerald-600 text-white border-none font-semibold text-[10px] tracking-wider uppercase px-2 py-0.5">
+                        Mock Test
+                      </Badge>
+                    )}
                   </div>
-                  <div className="flex items-center gap-2 text-xs">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
-                    <span>Core DA Subject (85 Marks)</span>
+                  <CardDescription className="text-sm font-medium text-muted-foreground">
+                    {isMock ? "Full-length 65-Question Practice Exam" : paper.title}
+                  </CardDescription>
+                </CardHeader>
+                <CardContent className="flex-1 space-y-4 pt-0">
+                  <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                    <Clock className="w-4 h-4 text-emerald-500/80" />
+                    <span>{paper.durationMinutes} minutes</span>
                   </div>
-                </div>
-              </CardContent>
-              <CardFooter className="pt-2 pb-6">
-                <Button 
-                  className="w-full font-medium" 
-                  size="lg"
-                  onClick={() => handleStart(paper.year)}
-                  data-testid={`button-start-${paper.year}`}
-                >
-                  Start Exam
-                </Button>
-              </CardFooter>
-            </Card>
-          ))}
+                  <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                    <BookOpen className="w-4 h-4 text-emerald-500/80" />
+                    <span>{paper.questions.length} Questions (100 Marks)</span>
+                  </div>
+                  
+                  <div className="space-y-2 mt-4 pt-4 border-t border-border">
+                    <div className="flex items-center gap-2 text-xs">
+                      <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
+                      <span>General Aptitude (15 Marks)</span>
+                    </div>
+                    <div className="flex items-center gap-2 text-xs">
+                      <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
+                      <span>Core DA Subject (85 Marks)</span>
+                    </div>
+                  </div>
+                </CardContent>
+                <CardFooter className="pt-2 pb-6">
+                  <Button 
+                    className={`w-full font-medium ${isMock ? 'bg-emerald-600 hover:bg-emerald-700 text-white' : ''}`} 
+                    size="lg"
+                    onClick={() => handleStart(paper.year)}
+                    data-testid={`button-start-${paper.year}`}
+                  >
+                    Start Exam
+                  </Button>
+                </CardFooter>
+              </Card>
+            );
+          })}
         </div>
         
         <div className="mt-16 bg-secondary/50 rounded-xl p-8 border border-border">

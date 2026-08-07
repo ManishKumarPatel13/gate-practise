@@ -3653,5 +3653,1196 @@ export const papers: Record<number, Paper> = {
         }
       }
     ]
-  }
+  },
+  2027: {
+  "year": 2027,
+  "title": "GATE DA Mock Test 1",
+  "durationMinutes": 180,
+  "questions": [
+    {
+      "id": "mock1-q1",
+      "questionNumber": 1,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-001.jpg",
+      "sourcePage": 1,
+      "text": "Extravagance : Frugality :: Arrogance : __________\nChoose the word that best fills the blank.",
+      "options": [
+        "Humility",
+        "Pride",
+        "Vanity",
+        "Confidence"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "mock1-q2",
+      "questionNumber": 2,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-002.jpg",
+      "sourcePage": 1,
+      "text": "The product of the digits of a three-digit number is 105. The sum of the digits of this number is _____",
+      "options": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": "mock1-q3",
+      "questionNumber": 3,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-003.jpg",
+      "sourcePage": 2,
+      "text": "Which one of the following words does **not** belong with the others?",
+      "options": [
+        "Guitar",
+        "Violin",
+        "Sitar",
+        "Trumpet"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": "mock1-q4",
+      "questionNumber": 4,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-004.jpg",
+      "sourcePage": 2,
+      "text": "Let $a, b$ be distinct positive real numbers with $a > b > 1$. Let $p = \\log_b(a)$ and $q = \\log_a(b)$. Which of the following is correct?",
+      "options": [
+        "$p > q > 0$",
+        "$q > p > 0$",
+        "$p = q$",
+        "$p > 0 > q$"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "mock1-q5",
+      "questionNumber": 5,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-005.jpg",
+      "sourcePage": 2,
+      "text": "'Had the flight not been delayed, the team would have reached the venue before the ceremony began.'\nBased only on the above sentence, which one of the following statements is true?",
+      "options": [
+        "The team reached before the ceremony began.",
+        "The flight was delayed.",
+        "The team missed the ceremony entirely.",
+        "The ceremony began after the team arrived."
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q6",
+      "questionNumber": 6,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-006.jpg",
+      "sourcePage": 2,
+      "text": "P is the brother of Q. R is the mother of P. S is the husband of R. T is the daughter of S.\nHow is T related to Q?",
+      "options": [
+        "T is the mother of Q",
+        "T is the sister of Q",
+        "T is the aunt of Q",
+        "Cannot be determined"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q7",
+      "questionNumber": 7,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-007.jpg",
+      "sourcePage": 3,
+      "text": "Five integers are picked from 0 to 25, with possible repetitions, such that their mean is 15, median is 20, and they have a single mode of 25.\nIgnoring permutations, the number of ways to pick these five integers is _____",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": "mock1-q8",
+      "questionNumber": 8,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-008.jpg",
+      "sourcePage": 3,
+      "text": "A can complete a work in 12 days, B in 15 days. They work together for 4 days, after which A leaves. In how many more days will B alone complete the remaining work?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q9",
+      "questionNumber": 9,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-009.jpg",
+      "sourcePage": 3,
+      "text": "The number of customers per day ($X$) visiting a store over the past 60 days is shown below. If the store's profit is ₹$500(X-2)$, what is the average profit (in ₹) per day over these 60 days?\n\n| $X$ | Number of days |\n|---|---|\n| 10 | 15 |\n| 12 | 20 |\n| 15 | 15 |\n| 18 | 10 |",
+      "options": [
+        "5,625",
+        "5,000",
+        "6,000",
+        "5,500"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "mock1-q10",
+      "questionNumber": 10,
+      "section": "GA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-010.jpg",
+      "sourcePage": 4,
+      "text": "Column-I has statements made by Meera; Column-II has responses given by Arjun.\n\n| Column-I | | Column-II |\n|---|---|---|\n| P. I can't find my keys anywhere. | | 1. I'll do it right now. |\n| Q. I have to finish this report by tonight. | | 2. I'll walk you through it. |\n| R. I don't understand this new software. | | 3. Let's retrace your steps together. |\n| S. I forgot to book the tickets. | | 4. I can help you with part of it. |\n\nIdentify the option with the correct match.",
+      "options": [
+        "P–3; Q–4; R–2; S–1",
+        "P–1; Q–2; R–3; S–4",
+        "P–4; Q–1; R–2; S–3",
+        "P–2; Q–3; R–4; S–1"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "mock1-q11",
+      "questionNumber": 11,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-011.jpg",
+      "sourcePage": 5,
+      "text": "For a classification problem, PCA is used on a dataset whose covariance matrix is a scalar multiple of the identity matrix. The principal components are:",
+      "options": [
+        "uniquely determined",
+        "not unique; any orthonormal basis is a valid choice",
+        "equal to the eigenvectors of the data matrix only",
+        "always aligned with the coordinate axes"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q12",
+      "questionNumber": 12,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-012.jpg",
+      "sourcePage": 5,
+      "text": "A dataset has 500 samples, of which 50 are held out for testing. If 5-fold cross-validation is used on the remaining data for model selection, each validation fold contains _____ samples.",
+      "options": [
+        "90",
+        "100",
+        "10",
+        "450"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "mock1-q13",
+      "questionNumber": 13,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-013.jpg",
+      "sourcePage": 5,
+      "text": "Which of the following uninformed search algorithms guarantees an optimal solution (shortest path in number of edges) for an unweighted graph while requiring less memory than Breadth-First Search in the worst case?",
+      "options": [
+        "Depth First Search",
+        "Breadth First Search",
+        "Iterative Deepening Search",
+        "Depth-Limited Search"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": "mock1-q14",
+      "questionNumber": 14,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-014.jpg",
+      "sourcePage": 6,
+      "text": "Which of the following statements is **NOT** true? (The names of the predicates are intuitive.)",
+      "options": [
+        "$\\forall x \\forall y\\ Sibling(x,y) \\Rightarrow Sibling(y,x)$",
+        "$\\exists x\\ Likes(x, Chocolate) \\Rightarrow \\neg \\forall x\\ \\neg Likes(x, Chocolate)$",
+        "\"Every dog is an animal\" is equivalent to $\\forall x\\ Dog(x) \\land Animal(x)$",
+        "\"All birds can fly\" is equivalent to $\\forall x\\ Bird(x) \\Rightarrow CanFly(x)$"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": "mock1-q15",
+      "questionNumber": 15,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-015.jpg",
+      "sourcePage": 6,
+      "text": "Consider merge sort on an array of $n$ elements where partitioning always splits the array into sizes $n/3$ and $2n/3$. Assume merge takes linear time. Which recurrence models $T(n)$?",
+      "options": [
+        "$T(n) = T(n/3) + T(2n/3) + O(n)$",
+        "$T(n) = 2T(n/2) + O(n)$",
+        "$T(n) = T(n-1) + O(n)$",
+        "$T(n) = 3T(n/3) + O(n)$"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "mock1-q16",
+      "questionNumber": 16,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-016.jpg",
+      "sourcePage": 6,
+      "text": "Consider the given Python program.\n```python\ndef f(x, lst=[]):\n    lst.append(x*x)\n    return lst\nprint(f(2))\nprint(f(3))\nprint(f(4, []))\nprint(f(5))\n```\nWhich of the following is the correct output?",
+      "options": [
+        "```\n[4]\n[9]\n[16]\n[25]\n```",
+        "```\n[4]\n[4, 9]\n[16]\n[4, 9, 25]\n```",
+        "```\n[4]\n[4, 9]\n[4, 9, 16]\n[4, 9, 25]\n```",
+        "```\n[4]\n[9]\n[4, 9, 16]\n[4, 9, 25]\n```"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q17",
+      "questionNumber": 17,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-017.jpg",
+      "sourcePage": 8,
+      "text": "Let $R(A,B,C,D,E)$ be a relational schema with functional dependency set $F = \\{A \\rightarrow BC,\\ C \\rightarrow D,\\ B \\rightarrow E\\}$. The only candidate key of $R$ is:",
+      "options": [
+        "A",
+        "C",
+        "AB",
+        "BC"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "mock1-q18",
+      "questionNumber": 18,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-018.jpg",
+      "sourcePage": 8,
+      "text": "A 3-dimensional data cube shows Sales for each combination of (Year, Country, Category). To view Sales for each combination of (Year, Country, Product), where Product is a lower level than Category, which OLAP operation should be performed?",
+      "options": [
+        "Roll-up",
+        "Drill-down",
+        "Slice",
+        "Dice"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q19",
+      "questionNumber": 19,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-019.jpg",
+      "sourcePage": 8,
+      "text": "Let $M$ be a randomly chosen non-empty subset of $S = \\{1, 2, 3, \\dots, 50\\}$. Which of the following is the probability that the product of all elements of $M$ is even?",
+      "options": [
+        "$2^{25}(2^{25}-1)/(2^{50}-1)$",
+        "$2^{25}/2^{50}$",
+        "$2^{25}(2^{25}-1)/2^{50}$",
+        "$1/(2^{50}-1)$"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "mock1-q20",
+      "questionNumber": 20,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-020.jpg",
+      "sourcePage": 9,
+      "text": "Suppose a computer program provides a non-negative integer-valued random solution to $n_1+n_2+n_3=15$. The probability that all of $n_1, n_2, n_3$ are positive is:",
+      "options": [
+        "$\\binom{12}{2}/\\binom{17}{2}$",
+        "$\\binom{14}{2}/\\binom{17}{2}$",
+        "$\\binom{14}{3}/\\binom{17}{3}$",
+        "$\\binom{12}{1}/\\binom{17}{1}$"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q21",
+      "questionNumber": 21,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-021.jpg",
+      "sourcePage": 9,
+      "text": "Let $M = \\begin{pmatrix}\\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta\\end{pmatrix}$ where $\\theta = \\frac{2\\pi}{7}$. Which of the following equals $M^{2023}$?",
+      "options": [
+        "$M$",
+        "$M^2$",
+        "$M^{-1}$",
+        "$I_2$"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": "mock1-q22",
+      "questionNumber": 22,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-022.jpg",
+      "sourcePage": 9,
+      "text": "Consider $S_1 = \\{x = (x_1,x_2,x_3,x_4)^T \\in \\mathbb{R}^4 \\mid x^Tx \\le 25\\}$. Let $S_2$ be a subspace of $\\mathbb{R}^4$ with dimension 3. The volume of $S_1 \\cap S_2$ is:",
+      "options": [
+        "$25\\pi$",
+        "$500\\pi/3$",
+        "$125\\pi$",
+        "$\\frac{4}{3}\\pi \\cdot 25$"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q23",
+      "questionNumber": 23,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-023.jpg",
+      "sourcePage": 10,
+      "text": "Match the Task with the appropriate Algorithm.\n\n| Task | Algorithm |\n|---|---|\n| T1 – Regression | A1 – Isolation Forest |\n| T2 – Dimensionality Reduction | A2 – t-SNE |\n| T3 – Anomaly Detection | A3 – LSTM |\n| T4 – Sequence Modeling | A4 – Ridge Regression |",
+      "options": [
+        "T1:A4, T2:A2, T3:A1, T4:A3",
+        "T1:A2, T2:A4, T3:A3, T4:A1",
+        "T1:A4, T2:A1, T3:A2, T4:A3",
+        "T1:A3, T2:A2, T3:A1, T4:A4"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "mock1-q24",
+      "questionNumber": 24,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-024.jpg",
+      "sourcePage": 10,
+      "text": "If sentence $X$ entails sentence $Y$, and $Y$ is FALSE under some interpretation $I$, then under $I$, $X$ must be:",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "Either TRUE or FALSE",
+        "Cannot be determined"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q25",
+      "questionNumber": 25,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-025.jpg",
+      "sourcePage": 11,
+      "text": "Consider a Binary Search Tree (BST). Which traversal(s), if given alone (without any other information), is/are sufficient to uniquely reconstruct the BST?",
+      "options": [
+        "In-order alone",
+        "Pre-order alone",
+        "Post-order alone",
+        "Both (B) and (C) individually suffice"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": "mock1-q26",
+      "questionNumber": 26,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 1,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-026.jpg",
+      "sourcePage": 11,
+      "text": "Consider relations $r(A,B)$ and $s(C,D)$, where $A$ is the primary key of $r$, and $C$ is a foreign key of $s$ referencing $A$. Which of the following operations will **NEVER** violate the foreign key constraint? (choose all that apply)",
+      "options": [
+        "Inserting records into relation $r$",
+        "Deleting records from relation $s$",
+        "Deleting records from relation $r$",
+        "Inserting records into relation $s$"
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "mock1-q27",
+      "questionNumber": 27,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-027.jpg",
+      "sourcePage": 11,
+      "text": "Let $f(x) = x^3 - 6x^2 + 9x$ defined on $[0,4]$. The function has a local maximum at $x = $ ____",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q28",
+      "questionNumber": 28,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 1,
+      "negativeMarks": 0.3333333333333333,
+      "imageUrl": "/question-pages/mock-1/q-028.jpg",
+      "sourcePage": 11,
+      "text": "Let $Z \\sim Normal(\\mu=0,\\sigma^2=1)$ with pdf $g(z)$, and $W \\sim Uniform(-2,2)$ with pdf $h(w)$. Which of the following is correct?",
+      "options": [
+        "$g(0) > h(0)$",
+        "$g(0) < h(0)$",
+        "$g(0) = h(0)$",
+        "Cannot be determined"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "mock1-q29",
+      "questionNumber": 29,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-029.jpg",
+      "sourcePage": 12,
+      "text": "Consider that for a supervised learning task, the objective function being minimized is $f_w(x) = wx$, where $x, w \\in \\mathbb{R}$. SGD with learning rate 0.05 is used. Suppose at the end of iteration $i$, $w = 8.00$. Let $x = 6.00$ be the input for iteration $(i+1)$. The value of $w$ at the end of iteration $(i+1)$ is __________ (Rounded off to two decimal places)",
+      "options": null,
+      "correctAnswer": {
+        "min": 7.7,
+        "max": 7.7,
+        "display": "7.70 to 7.70"
+      }
+    },
+    {
+      "id": "mock1-q30",
+      "questionNumber": 30,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-030.jpg",
+      "sourcePage": 12,
+      "text": "Consider a game tree where MAX starts at the root with three strategies: 1, 2, 3. For each, MIN follows with three strategies: 1, 2, 3, and the game ends. Terminal utility values are:\n\nBranch 1 (MIN options 1,2,3): 4, 9, −2\nBranch 2 (MIN options 1,2,3): 3, 7, 10\nBranch 3 (MIN options 1,2,3): −5, 6, 2\n\nBoth players play optimally. At the root, the best strategy for MAX is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 2,
+        "max": 2,
+        "display": "2 to 2"
+      }
+    },
+    {
+      "id": "mock1-q31",
+      "questionNumber": 31,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-031.jpg",
+      "sourcePage": 12,
+      "text": "Let $A$ be a sorted array containing 2000 distinct integers. A recursive binary search (3-way comparison: equal/less/greater) is performed to find element $y$. The maximum number of comparisons if $y$ is not in $A$ is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 11,
+        "max": 11,
+        "display": "11 to 11"
+      }
+    },
+    {
+      "id": "mock1-q32",
+      "questionNumber": 32,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-032.jpg",
+      "sourcePage": 12,
+      "text": "In a relational database, a B+ Tree Index is to be built on a key field. Node size = 8192 bytes, Node Pointer size = 8 bytes, Search Key size = 14 bytes. The maximum number of Node Pointers in a non-leaf node is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 373,
+        "max": 373,
+        "display": "373 to 373"
+      }
+    },
+    {
+      "id": "mock1-q33",
+      "questionNumber": 33,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-033.jpg",
+      "sourcePage": 13,
+      "text": "The number of bijections $f(\\cdot)$ from the set $S=\\{1,2,3,4,5\\}$ to itself such that $f(f(n)) = n$ for all $n \\in S$ is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 26,
+        "max": 26,
+        "display": "26 to 26"
+      }
+    },
+    {
+      "id": "mock1-q34",
+      "questionNumber": 34,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-034.jpg",
+      "sourcePage": 13,
+      "text": "Let $X$ be an exponentially distributed random variable with mean $\\lambda (>0)$. If $P(X>4) = 0.40$, then $P(X>8 \\mid X>4)$ is __________ (Rounded off to two decimal places)",
+      "options": null,
+      "correctAnswer": {
+        "min": 0.4,
+        "max": 0.4,
+        "display": "0.40 to 0.40"
+      }
+    },
+    {
+      "id": "mock1-q35",
+      "questionNumber": 35,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 1,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-035.jpg",
+      "sourcePage": 13,
+      "text": "The value of $\\displaystyle\\sum_{i=0}^{\\infty}\\sum_{j=0}^{\\infty} 3^{-i}\\,4^{-j}$ is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 2,
+        "max": 2,
+        "display": "2 to 2"
+      }
+    },
+    {
+      "id": "mock1-q36",
+      "questionNumber": 36,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-036.jpg",
+      "sourcePage": 13,
+      "text": "Let four points in 2-D space be: P1: [1,2], P2: [4,6], P3: [5,1], P4: [2,3]. Hierarchical Agglomerative Clustering uses Manhattan Distance. Which two points will be merged first?",
+      "options": [
+        "P1, P2",
+        "P2, P3",
+        "P3, P4",
+        "P1, P4"
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": "mock1-q37",
+      "questionNumber": 37,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-037.jpg",
+      "sourcePage": 13,
+      "text": "Which of the following statements is true for Lasso Regression?",
+      "options": [
+        "The regularizer guards against underfitting on training data.",
+        "The regularizer of Lasso Regression uses the $L_2$ norm.",
+        "Lasso Regression can drive some coefficients exactly to zero, performing feature selection.",
+        "Lasso Regression always has a unique closed-form solution like OLS."
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": "mock1-q38",
+      "questionNumber": 38,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-038.jpg",
+      "sourcePage": 14,
+      "text": "Assume a Focused ($C$) person will Achieve ($S$) if the person is also Consistent ($D$), but will not achieve otherwise. Consider the statements:\n(i) $C \\land S \\Leftrightarrow D$\n(ii) $C \\Rightarrow (S \\Leftrightarrow D)$\n(iii) $C \\Leftrightarrow ((D \\Rightarrow S) \\lor \\neg S)$\n\nWhich of the following options is correct?",
+      "options": [
+        "Both (i) and (ii) are TRUE",
+        "Only (ii) is TRUE",
+        "Both (ii) and (iii) are TRUE",
+        "Only (iii) is TRUE"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q39",
+      "questionNumber": 39,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-039.jpg",
+      "sourcePage": 14,
+      "text": "A recursive function in Python is given.\n```python\ndef mystery(n):\n    if n <= 0:\n        return 1\n    else:\n        return mystery(n-1) + mystery(n-2)\n```\nConsider the function call `mystery(5)`. The total number of function calls (stack activations), including the initial call, is:",
+      "options": [
+        "17",
+        "21",
+        "25",
+        "29"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": "mock1-q40",
+      "questionNumber": 40,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-040.jpg",
+      "sourcePage": 15,
+      "text": "Let $G = (V,E)$ be a directed graph (may contain cycles, no self-loops, not necessarily strongly connected). Let $G^R$ be the graph with all edges of $G$ reversed. Which of the following statements must **always** be true, regardless of the structure of $G$?",
+      "options": [
+        "If $u$ is reachable in DFS of $G$ from $v$, then $u$ is also reachable in BFS of $G^R$ from $v$.",
+        "In $G^R$, DFS from $v$ visits the same set of vertices as BFS from $v$ in $G$.",
+        "The order of vertices visited in DFS of $G^R$ from $v$ is the reverse of the order visited in BFS of $G$ from $v$.",
+        "If $u$ is reachable in BFS of $G$ from $v$, then $v$ is also reachable in DFS of $G^R$ from $u$."
+      ],
+      "correctAnswer": "D"
+    },
+    {
+      "id": "mock1-q41",
+      "questionNumber": 41,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-041.jpg",
+      "sourcePage": 15,
+      "text": "In a B+ Tree where each leaf node holds a maximum of 5 key values, what is the minimum number of key values in a non-root leaf node (to satisfy the at-least-half-full condition)?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": "mock1-q42",
+      "questionNumber": 42,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-042.jpg",
+      "sourcePage": 16,
+      "text": "Consider relations $X(P,Q,R)$, $Y(P,Q,S)$, and $Z(P,T)$:\n\n$X$: (P1,Q1,R1), (P2,Q2,R2), (P3,Q1,R3)\n$Y$: (P1,Q1,5), (P1,Q2,8), (P2,Q1,2), (P3,Q1,9)\n$Z$: (P1,T1), (P2,T2), (P3,T3)\n\nConsider the relational algebra expression\n$$\\Pi_{PRS}\\big[(\\sigma_{Q=Q1}[X \\Join Y]) \\Join (\\sigma_{S>3}[Y \\Join Z])\\big]$$\n\nWhich of the following is the correct output?",
+      "options": [
+        "One row (P1, R1, 5)",
+        "Two rows (P1, R1, 5) and (P3, R3, 9)",
+        "Zero rows",
+        "Three rows (P1, R1, 5), (P3, R3, 9), (P2, R2, 2)"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q43",
+      "questionNumber": 43,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-043.jpg",
+      "sourcePage": 16,
+      "text": "Consider concept hierarchies: Year→Month→Day, Country→State→City, Category→Type→Item (each with 3 levels). The total number of possible data cuboids from these hierarchies is:",
+      "options": [
+        "$4^3$",
+        "$3^3$",
+        "$3!$",
+        "$4!$"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "mock1-q44",
+      "questionNumber": 44,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-044.jpg",
+      "sourcePage": 16,
+      "text": "Let $X$ and $Y$ be independent random variables. $X \\sim Bernoulli(p=0.4)$ and $Y \\sim Normal(\\mu=0, \\sigma^2=225)$. The variance of $(3X-1)Y$ is:",
+      "options": [
+        "225",
+        "495",
+        "90",
+        "45"
+      ],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "mock1-q45",
+      "questionNumber": 45,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-045.jpg",
+      "sourcePage": 17,
+      "text": "Let $L = \\displaystyle\\lim_{n\\to\\infty}\\sum_{k=0}^{2n}\\frac{e^{-n}n^k}{k!}$. The value of $L$ is:",
+      "options": [
+        "0",
+        "0.5",
+        "1.0",
+        "$e^{-1}$"
+      ],
+      "correctAnswer": "C"
+    },
+    {
+      "id": "mock1-q46",
+      "questionNumber": 46,
+      "section": "DA",
+      "type": "MCQ",
+      "marks": 2,
+      "negativeMarks": 0.6666666666666666,
+      "imageUrl": "/question-pages/mock-1/q-046.jpg",
+      "sourcePage": 17,
+      "text": "Let $\\gamma_1,\\gamma_2,\\gamma_3$ be the eigenvalues of $\\begin{pmatrix}1 & 0 & 0\\\\0 & \\cos t & \\sin t\\\\0 & -\\sin t & \\cos t\\end{pmatrix}$, $t \\in [-\\pi,\\pi]$. Which option lists all values of $t$ satisfying $\\gamma_1+\\gamma_2+\\gamma_3 = 1+\\sqrt{3}$?",
+      "options": [
+        "$\\{\\pi/6, -\\pi/6\\}$",
+        "$\\{\\pi/3, -\\pi/3\\}$",
+        "$\\{\\pi/4, -\\pi/4\\}$",
+        "$\\{\\pi/6, -\\pi/3\\}$"
+      ],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "mock1-q47",
+      "questionNumber": 47,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-047.jpg",
+      "sourcePage": 17,
+      "text": "25 emails from Sender X and 15 emails from Sender Y were mixed. A classifier predicted the sender of each. Of X's emails, 5 were classified as Y. Of Y's emails, 3 were classified as X. Which of the following statements is/are true?",
+      "options": [
+        "Accuracy of the classifier is 4/5.",
+        "Precision of Class X is higher than Precision of Class Y.",
+        "Recall of Class X is higher than Recall of Class Y.",
+        "Accuracy of the classifier is 33/40."
+      ],
+      "correctAnswer": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "mock1-q48",
+      "questionNumber": 48,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-048.jpg",
+      "sourcePage": 18,
+      "text": "Let $P(x)$ be a predicate. Which of the following statements is/are **NOT** valid in first-order logic?",
+      "options": [
+        "$\\exists x\\ P(x) \\Rightarrow \\forall x\\ P(x)$",
+        "$\\forall x\\ P(x) \\Rightarrow \\exists x\\ P(x)$",
+        "$\\exists x\\ P(x) \\Leftrightarrow \\forall x\\ P(x)$",
+        "$\\exists x\\ \\neg P(x) \\Rightarrow \\forall x\\ \\neg P(x)$"
+      ],
+      "correctAnswer": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "mock1-q49",
+      "questionNumber": 49,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-049.jpg",
+      "sourcePage": 18,
+      "text": "Consider sorting $Q = [2, 1, 4, 3, 6, 5]$ in ascending order. Let N1 = total comparisons by (naive, no early-exit) Bubble Sort, N2 = total comparisons by Insertion Sort. Which of the following is/are correct?",
+      "options": [
+        "N1 = 10, N2 = 5",
+        "N1 > N2",
+        "Insertion Sort on Q performs exactly 3 shifts",
+        "Both Bubble Sort and Insertion Sort on Q will make at least one unnecessary comparison"
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "mock1-q50",
+      "questionNumber": 50,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-050.jpg",
+      "sourcePage": 18,
+      "text": "Consider the given Python program.\n```python\ndef outer():\n    y = []\n    def inner(v):\n        y.append(v*2)\n        return y\n    return inner\ng1 = outer()\ng2 = outer()\nprint(g1(5))    # Line P\nprint(g2(10))   # Line Q\nprint(g1(15))   # Line R\nprint(g2(20))   # Line S\n```\nWhich of the following is/are correct?",
+      "options": [
+        "g1 and g2 share the same list y",
+        "Output of Line Q is [20]",
+        "Output of Line R is [10, 30]",
+        "Output of Line S is [20, 40]"
+      ],
+      "correctAnswer": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "mock1-q51",
+      "questionNumber": 51,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-051.jpg",
+      "sourcePage": 19,
+      "text": "Consider table `Student(RollNo, Section)`, `RollNo` is primary key, `Section` is NOT NULL. We want `SectionSize` for each student (number of students sharing their section). Which of the following queries is/are correct?",
+      "options": [
+        "```sql\nSELECT S.RollNo, T.SectionSize\nFROM Student AS S, (SELECT Section, COUNT(*) AS SectionSize\n                     FROM Student GROUP BY Section) AS T\nWHERE S.Section = T.Section\n```",
+        "```sql\nSELECT RollNo, COUNT(Section) AS SectionSize\nFROM Student\nGROUP BY RollNo\n```",
+        "```sql\nSELECT S1.RollNo, COUNT(S2.RollNo) AS SectionSize\nFROM Student AS S1, Student AS S2\nWHERE S1.Section = S2.Section\nGROUP BY S1.RollNo\n```",
+        "```sql\nSELECT RollNo, (SELECT COUNT(*) FROM Student) AS SectionSize\nFROM Student\n```"
+      ],
+      "correctAnswer": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "id": "mock1-q52",
+      "questionNumber": 52,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-052.jpg",
+      "sourcePage": 20,
+      "text": "Let $M = I_n - \\frac{1}{n}\\mathbf{1}\\mathbf{1}^T$, where $\\mathbf{1}=(1,\\dots,1)^T \\in \\mathbb{R}^n$. Which of the following is/are correct?",
+      "options": [
+        "$M^T = M$",
+        "$M^2 = M$",
+        "$Trace(M) = n-1$",
+        "$M$ is invertible"
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "mock1-q53",
+      "questionNumber": 53,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-053.jpg",
+      "sourcePage": 20,
+      "text": "Let $X_1,\\dots,X_n$ be i.i.d. $Normal(0,4)$. Define $\\bar{X} = \\frac{1}{n}\\sum X_i$. Which of the following is/are correct?",
+      "options": [
+        "$\\sum_{i=1}^n (X_i/2)^2$ follows Chi-square with $n$ degrees of freedom.",
+        "$\\sum_{i=1}^n (X_i-\\bar{X})^2/4$ follows Chi-square with $(n-1)$ degrees of freedom.",
+        "$(X_1^2+X_n^2)/4$ follows Chi-square distribution with 3 degrees of freedom.",
+        "$(\\sqrt{n}\\,\\bar{X}/2)^2$ follows Chi-square distribution with 1 degree of freedom."
+      ],
+      "correctAnswer": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "mock1-q54",
+      "questionNumber": 54,
+      "section": "DA",
+      "type": "MSQ",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-054.jpg",
+      "sourcePage": 21,
+      "text": "Let $X$ be a discrete-valued random variable with CDF $F(x)$. Which of the following is/are correct?",
+      "options": [
+        "$F(x)$ is always a positive function.",
+        "$F(x)$ is a non-decreasing function.",
+        "$F(x)$ has jump discontinuities.",
+        "$F(x)$ is a left-continuous function."
+      ],
+      "correctAnswer": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "mock1-q55",
+      "questionNumber": 55,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-055.jpg",
+      "sourcePage": 21,
+      "text": "Linear Ridge Regression learns $y_{pred} = w^Tx$, $w,x \\in \\mathbb{R}^2$, using Mean Absolute Error (MAE), with regularizer weight 0.5. At an intermediate step, $w = [2.00, -1.00]^T$. For input $x = [3.00, 1.00]^T$, let $y_{true} = x_1 + x_2$. The value of the overall regularized loss function for this instance is __________ (Rounded off to two decimal places)",
+      "options": null,
+      "correctAnswer": {
+        "min": 3.5,
+        "max": 3.5,
+        "display": "3.50 to 3.50"
+      }
+    },
+    {
+      "id": "mock1-q56",
+      "questionNumber": 56,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-056.jpg",
+      "sourcePage": 21,
+      "text": "A fully-connected feed-forward MLP has 20 neurons in the input layer, two hidden layers with 6 and 4 neurons respectively, and an output layer with 2 neurons. Assume biases are used in all layers except the input layer. The number of learnable parameters is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 164,
+        "max": 164,
+        "display": "164 to 164"
+      }
+    },
+    {
+      "id": "mock1-q57",
+      "questionNumber": 57,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-057.jpg",
+      "sourcePage": 22,
+      "text": "A test for disease D has sensitivity 90% and specificity 85%. Disease prevalence in the population is 20%. If a person tests positive, the probability that they actually have the disease is __________ (Rounded off to two decimal places)",
+      "options": null,
+      "correctAnswer": {
+        "min": 0.6,
+        "max": 0.6,
+        "display": "0.60 to 0.60"
+      }
+    },
+    {
+      "id": "mock1-q58",
+      "questionNumber": 58,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-058.jpg",
+      "sourcePage": 22,
+      "text": "Consider the given Python program.\n```python\ndef fun(L, i=0):\n    if i >= len(L)-1:\n        return 0\n    if L[i] > L[i+1]:\n        L[i+1], L[i] = L[i], L[i+1]\n        return 1+fun(L, i+1)\n    else:\n        return fun(L, i+1)\n\ndata = [4, 1, 3, 5, 2]\ncount = 0\nfor _ in range(len(data)):\n    count += fun(data)\nprint(count)\n```\nThe output of the program is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 5,
+        "max": 5,
+        "display": "5 to 5"
+      }
+    },
+    {
+      "id": "mock1-q59",
+      "questionNumber": 59,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-059.jpg",
+      "sourcePage": 22,
+      "text": "Let relations $X(P,Q,R)$ and $Y(P,S)$ be:\n\n$X$: (P1,Q1,R1), (P2,Q2,R2), (P3,Q3,R3)\n$Y$: (P1,20), (P1,25), (P2,30), (P3,5)\n\nConsider the tuple relational calculus expression:\n$$\\{t \\mid t \\in X \\land \\exists z \\in X (t[P]=z[P]) \\land \\exists m \\in Y (m[P]=t[P] \\land m[S]>15)\\}$$\n\nThe number of tuples returned is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 2,
+        "max": 2,
+        "display": "2 to 2"
+      }
+    },
+    {
+      "id": "mock1-q60",
+      "questionNumber": 60,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-060.jpg",
+      "sourcePage": 23,
+      "text": "Let `Account` be a relation:\n\n| AccNo | Balance |\n|---|---|\n| A1 | 3000 |\n| A2 | 3000 |\n| A3 | 7000 |\n| A4 | 12000 |\n| A5 | 20000 |\n| A6 | 20000 |\n\n```sql\nSELECT AccNo FROM Account AS A\nWHERE (SELECT COUNT(*) FROM Account AS B WHERE A.Balance < B.Balance)\n      >= (SELECT COUNT(*) FROM Account AS C WHERE A.Balance > C.Balance)\n```\nThe number of rows returned by this query is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "display": "3 to 3"
+      }
+    },
+    {
+      "id": "mock1-q61",
+      "questionNumber": 61,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-061.jpg",
+      "sourcePage": 24,
+      "text": "Consider an ER model with entities $E1(A_{11},A_{12},A_{13},A_{14})$ and $E2(A_{21},A_{22},A_{23})$. Let $A_{13}$ be a multi-valued attribute. $A_{11}$ and $A_{21}$ are the primary keys of E1 and E2 respectively. Let R12 be a **one-to-many** relationship (E1 side many, E2 side one), with total participation of E1 and partial participation of E2. The minimum number of relations required to convert the ER model into a relational model (each relation in 3NF) is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 3,
+        "max": 3,
+        "display": "3 to 3"
+      }
+    },
+    {
+      "id": "mock1-q62",
+      "questionNumber": 62,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-062.jpg",
+      "sourcePage": 24,
+      "text": "For a dataset $\\{x_1,\\dots,x_n\\}$, $n=50$, it is known that\n$$\\frac{1}{1000}\\sum_{i=1}^n\\sum_{j=1}^n (x_i-x_j)^2 = 49$$\nLet $\\bar{x} = \\frac{1}{n}\\sum_{i=1}^n x_i$. The value of $\\frac{1}{49}\\sum_{i=1}^n (x_i-\\bar{x})^2$ is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 10,
+        "max": 10,
+        "display": "10 to 10"
+      }
+    },
+    {
+      "id": "mock1-q63",
+      "questionNumber": 63,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-063.jpg",
+      "sourcePage": 24,
+      "text": "Let $X \\sim Uniform(-2,2)$. The conditional distribution of $Y$ given $X=x$ is $Uniform(x^2-0.5,\\ x^2+0.5)$. The value of $correlation(X,Y)$ is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 0,
+        "max": 0,
+        "display": "0 to 0"
+      }
+    },
+    {
+      "id": "mock1-q64",
+      "questionNumber": 64,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-064.jpg",
+      "sourcePage": 24,
+      "text": "Let $A_{4\\times 4}$ be a matrix such that each element follows $Bernoulli(p=0.5)$ independently. The probability that the row-sum of the first row and the column-sum of the second column are both equal to 2 is __________ (Rounded off to two decimal places)",
+      "options": null,
+      "correctAnswer": {
+        "min": 0.14,
+        "max": 0.14,
+        "display": "0.14 to 0.14"
+      }
+    },
+    {
+      "id": "mock1-q65",
+      "questionNumber": 65,
+      "section": "DA",
+      "type": "NAT",
+      "marks": 2,
+      "negativeMarks": 0,
+      "imageUrl": "/question-pages/mock-1/q-065.jpg",
+      "sourcePage": 25,
+      "text": "Let $A = \\big(I_n - \\frac{1}{n}\\mathbf{1}\\mathbf{1}^T\\big)$, where $\\mathbf{1}=(1,\\dots,1)^T \\in \\mathbb{R}^n$. The value of $\\max_{S} x^TAx$, where $S=\\{x \\in \\mathbb{R}^n \\mid x^Tx=1\\}$, is __________ (Answer in integer)",
+      "options": null,
+      "correctAnswer": {
+        "min": 1,
+        "max": 1,
+        "display": "1 to 1"
+      }
+    }
+  ]
+}
 };

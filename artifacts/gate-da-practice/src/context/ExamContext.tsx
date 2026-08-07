@@ -39,7 +39,9 @@ export function ExamProvider({ children }: { children: ReactNode }) {
     if (saved) {
       try {
         const parsed = JSON.parse(saved);
-        // Only restore if not submitted, or handle gracefully
+        if (parsed.paper && papers[parsed.paper.year]) {
+          parsed.paper = papers[parsed.paper.year];
+        }
         return parsed;
       } catch (e) {
         console.error('Failed to parse saved exam state', e);

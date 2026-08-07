@@ -226,7 +226,7 @@ export function QuestionImageViewer({
             <div className="flex items-center gap-2">
               <DialogTitle className="text-base font-semibold text-slate-100 flex items-center gap-2">
                 <Sparkles className="w-4 h-4 text-indigo-400" />
-                GATE {year} - Q.{questionNumber} (Page {sourcePage})
+                {year >= 2027 ? 'GATE DA Mock Test 1' : `GATE ${year}`} - Q.{questionNumber} (Page {sourcePage})
               </DialogTitle>
               <Badge variant="outline" className="text-slate-400 border-slate-700 text-xs">
                 Zoom & Pan Mode
